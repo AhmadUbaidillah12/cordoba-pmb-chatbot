@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PMB | Universitas Islam Cordoba</title>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- STICKY NAVBAR -->
+    <nav id="navbar" class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-graduation-cap"></i> UI Cordoba
+            </a>
+            <ul class="nav-links">
+                <li><a href="#hero" class="nav-link">Beranda</a></li>
+                <li><a href="#prodi" class="nav-link">Program Studi</a></li>
+                <li><a href="#biaya" class="nav-link">Biaya Kuliah</a></li>
+                <li><a href="#beasiswa" class="nav-link">Beasiswa</a></li>
+                <li><a href="#testimoni" class="nav-link">Testimoni</a></li>
+                <li><a href="#kontak" class="nav-link">Kontak</a></li>
+            </ul>
+            <a href="#cta" class="btn-primary nav-btn">Daftar Sekarang</a>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content text-center reveal">
+            <span class="badge">🎉 Beasiswa hingga 100% tersedia</span>
+            <h1 class="hero-title">Penerimaan Mahasiswa Baru<br>Universitas Islam Cordoba</h1>
+            <p class="hero-subtitle">Bangun Masa Depan Bersama Kampus Berbasis Teknologi dan Nilai Islam. "Excellent in Science, Growth in Faith"</p>
+            <div class="hero-buttons">
+                <a href="#cta" class="btn-primary btn-large glow-effect">Daftar Sekarang</a>
+                <a href="#prodi" class="btn-secondary btn-large">Lihat Program Studi</a>
+            </div>
+            
+            <!-- Statistics Banner -->
+            <div class="stats-container">
+                <div class="stat-item">
+                    <h3 class="counter" data-target="1200">0</h3><span class="plus">+</span>
+                    <p>Mahasiswa</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="counter" data-target="7">0</h3>
+                    <p>Program Studi</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="counter" data-target="50">0</h3><span class="plus">+</span>
+                    <p>Dosen Profesional</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="counter" data-target="10">0</h3><span class="plus">+</span>
+                    <p>Mitra Industri</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROGRAM STUDI SECTION -->
+    <section id="prodi" class="section bg-light">
+        <div class="container reveal">
+            <div class="section-header text-center">
+                <h2>Fakultas & Program Studi</h2>
+                <div class="divider"></div>
+                <p>Pilih program studi yang sesuai dengan passion dan wujudkan karir impian Anda.</p>
+            </div>
+            
+            <div class="grid prodi-grid">
+                <!-- Card 1 -->
+                <div class="card hover-up">
+                    <div class="card-icon"><i class="fa-solid fa-book-quran"></i></div>
+                    <h3>S1 Pendidikan Agama Islam</h3>
+                    <p class="text-muted">Mencetak pendidik agama Islam profesional yang melek teknologi digital.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="card hover-up">
+                    <div class="card-icon"><i class="fa-solid fa-chalkboard-user"></i></div>
+                    <h3>S1 Pendidikan Guru MI</h3>
+                    <p class="text-muted">Mendidik calon guru Madrasah Ibtidaiyah yang unggul dan inovatif.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="card hover-up">
+                    <div class="card-icon"><i class="fa-solid fa-calculator"></i></div>
+                    <h3>S1 Tadris Matematika</h3>
+                    <p class="text-muted">Mencetak tenaga pendidik matematika berbasis logika dan saintifik.</p>
+                </div>
+                <!-- Card 4 -->
+                <div class="card hover-up">
+                    <div class="card-icon"><i class="fa-solid fa-language"></i></div>
+                    <h3>S1 Tadris Bahasa Inggris</h3>
+                    <p class="text-muted">Berkomunikasi global dengan kecakapan pedagogik bahasa Inggris.</p>
+                </div>
+                <!-- Card 5 -->
+                <div class="card hover-up">
+                    <div class="card-icon"><i class="fa-solid fa-hands-holding-child"></i></div>
+                    <h3>S1 Bimbingan & Konseling Islam</h3>
+                    <p class="text-muted">Menjadi konselor profesional dengan pendekatan psikologi keislaman.</p>
+                </div>
+                <!-- Card 6 -->
+                <div class="card hover-up">
+                    <div class="card-icon"><i class="fa-solid fa-chart-pie"></i></div>
+                    <h3>S1 Ekonomi Syariah</h3>
+                    <p class="text-muted">Mengembangkan keahlian bisnis dan keuangan berbasis syariah modern.</p>
+                </div>
+                <!-- Card 7 -->
+                <div class="card hover-up">
+                    <div class="card-icon"><i class="fa-solid fa-mosque"></i></div>
+                    <h3>S1 Ilmu Al-Qur'an & Tafsir</h3>
+                    <p class="text-muted">Mengkaji sains dan Al-Qur'an untuk menjawab tantangan zaman.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BIAYA KULIAH SECTION -->
+    <section id="biaya" class="section">
+        <div class="container reveal">
+            <div class="section-header text-center">
+                <h2>Biaya Kuliah</h2>
+                <div class="divider"></div>
+                <p>Biaya kuliah terjangkau dan tersedia berbagai program beasiswa meringankan investasi pendidikan Anda.</p>
+            </div>
+            
+            <div class="pricing-card card hover-up mx-auto">
+                <div class="pricing-header bg-maroon-gradient text-white">
+                    <h3>Komponen Biaya Reguler</h3>
+                </div>
+                <div class="pricing-body">
+                    <ul class="pricing-list">
+                        <li>
+                            <div class="pricing-item">
+                                <span class="item-name"><i class="fa-solid fa-file-signature text-maroon"></i> Biaya Pendaftaran</span>
+                                <span class="item-price">Rp 200.000</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="pricing-item">
+                                <span class="item-name"><i class="fa-solid fa-building-columns text-maroon"></i> Daftar Ulang & SPP / UKT per Semester</span>
+                                <span class="item-price">Rp 2.500.000</span>
+                            </div>
+                        </li>
+                    </ul>
+                    <p class="text-center text-muted text-sm mt-3">* Biaya dapat bervariasi tergantung jurusan dan kelas karyawan. Silakan hubungi admin untuk rincian detail.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BEASISWA SECTION -->
+    <section id="beasiswa" class="section bg-light">
+        <div class="container reveal">
+            <div class="section-header text-center">
+                <h2>Program Beasiswa</h2>
+                <div class="divider"></div>
+                <p>Dukungan finansial bagi mahasiswa berprestasi dan penghafal Al-Qur'an.</p>
+            </div>
+            
+            <div class="grid grid-2">
+                <!-- Beasiswa 1 -->
+                <div class="card hover-up beasiswa-card modern-glass">
+                    <div class="beasiswa-header">
+                        <div class="icon-wrap bg-maroon-gradient"><i class="fa-solid fa-book-open-reader text-white"></i></div>
+                        <h3>Beasiswa Tahfidz</h3>
+                    </div>
+                    <ul class="check-list">
+                        <li><i class="fa-solid fa-circle-check text-maroon"></i> Gratis Uang Gedung 100%</li>
+                        <li><i class="fa-solid fa-circle-check text-maroon"></i> Potongan 100% SPP/UKT selama 8 semester</li>
+                        <li><i class="fa-solid fa-circle-check text-maroon"></i> Syarat hafalan 30 juz dan lulus tes lisan</li>
+                    </ul>
+                </div>
+
+                <!-- Beasiswa 2 -->
+                <div class="card hover-up beasiswa-card modern-glass">
+                    <div class="beasiswa-header">
+                        <div class="icon-wrap bg-maroon-gradient"><i class="fa-solid fa-hand-holding-heart text-white"></i></div>
+                        <h3>Beasiswa Yayasan</h3>
+                    </div>
+                    <ul class="check-list">
+                        <li><i class="fa-solid fa-circle-check text-maroon"></i> Gratis Uang Gedung 100%</li>
+                        <li><i class="fa-solid fa-circle-check text-maroon"></i> Potongan 25% SPP/UKT selama 8 semester</li>
+                        <li><i class="fa-solid fa-circle-check text-maroon"></i> Syarat & Ketentuan Berlaku</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONI MAHASISWA -->
+    <section id="testimoni" class="section">
+        <div class="container reveal">
+            <div class="section-header text-center">
+                <h2>Testimoni Mahasiswa</h2>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="testimonial-slider-container">
+                <div class="testimonial-slider" id="testimonialSlider">
+                    <!-- slide 1 -->
+                    <div class="testimonial-card">
+                        <div class="testi-content">
+                            <i class="fa-solid fa-quote-left quote-icon text-maroon"></i>
+                            <p>"Belajar di UI Cordoba memberikan saya wawasan keagamaan yang kuat sekaligus skill teknologi digital yang relevan dengan masa depan. Fasilitas sangat mendukung!"</p>
+                        </div>
+                        <div class="testi-author">
+                            <div class="author-avatar"><i class="fa-solid fa-user-graduate"></i></div>
+                            <div class="author-info">
+                                <h4>Ahmad Fathoni</h4>
+                                <span>S1 Pendidikan Agama Islam</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- slide 2 -->
+                    <div class="testimonial-card">
+                        <div class="testi-content">
+                            <i class="fa-solid fa-quote-left quote-icon text-maroon"></i>
+                            <p>"Dosen-dosennya sangat profesional. Saya juga mendapat program Beasiswa Yayasan yang sangat meringankan beban biaya kuliah saya. Terima kasih UI Cordoba!"</p>
+                        </div>
+                        <div class="testi-author">
+                            <div class="author-avatar"><i class="fa-solid fa-user-graduate"></i></div>
+                            <div class="author-info">
+                                <h4>Siti Aisyah</h4>
+                                <span>S1 Ekonomi Syariah</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slider-controls text-center mt-3">
+                    <button id="prevBtn" class="btn-icon"><i class="fa-solid fa-chevron-left"></i></button>
+                    <button id="nextBtn" class="btn-icon"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section id="cta" class="section cta-section bg-maroon-gradient text-white text-center">
+        <div class="container reveal">
+            <h2 class="mb-2">Siap Bergabung dengan Universitas Islam Cordoba?</h2>
+            <p class="mb-4">Jadilah bagian dari generasi unggul bernilai Islami dan berjiwa digital.</p>
+            <a href="#" class="btn-secondary btn-large glow-effect-white">Daftar Sekarang <i class="fa-solid fa-arrow-right ml-2"></i></a>
+        </div>
+    </section>
+
+    <!-- KONTAK & FOOTER SECTION -->
+    <footer id="kontak" class="footer">
+        <div class="container reveal">
+            <div class="footer-grid grid grid-3">
+                <div class="footer-brand">
+                    <h3 class="mb-3"><i class="fa-solid fa-graduation-cap"></i> UI Cordoba</h3>
+                    <p class="text-sm">Universitas Islam Cordoba Banyuwangi mengintegrasikan nilai-nilai keislaman dengan teknologi digital tingkat lanjut.</p>
+                    <div class="social-links mt-3">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4 class="mb-3">Tautan Cepat</h4>
+                    <ul>
+                        <li><a href="#hero">Beranda</a></li>
+                        <li><a href="#prodi">Program Studi</a></li>
+                        <li><a href="#beasiswa">Beasiswa</a></li>
+                        <li><a href="#testimoni">Testimoni PMB</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4 class="mb-3">Hubungi Kami</h4>
+                    <ul class="contact-list">
+                        <li><i class="fa-solid fa-location-dot"></i> Jl. KH. Achmad Musayyidi No.09, Karangdoro, Tegalsari, Banyuwangi, Jawa Timur.</li>
+                        <li><i class="fa-brands fa-whatsapp"></i> +62 812-3456-7890 (Admin PMB)</li>
+                        <li><i class="fa-solid fa-envelope"></i> pmb@uicordoba.ac.id</li>
+                        <li><i class="fa-solid fa-globe"></i> www.uicordoba.ac.id</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom text-center">
+                <p>&copy; 2026 Universitas Islam Cordoba Banyuwangi. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING CHATBOT WIDGET -->
+    <div id="chatbot-widget">
+        <!-- The Floating Button -->
+        <button id="chatbot-toggle-btn" class="chatbot-toggle-btn glow-effect" aria-label="Buka Chatbot">
+            <i class="fa-solid fa-robot"></i>
+        </button>
+
+        <!-- The Chatbot Popup -->
+        <div id="chatbot-popup" class="chatbot-popup hidden">
+            <div class="chatbot-wrapper">
+                <header class="chatbot-header">
+                    <div class="header-info">
+                        <h1>Cordoba Chat AI</h1>
+                        <p>Penerimaan Mahasiswa Baru</p>
+                    </div>
+                    <button id="close-chatbot" class="close-btn"><i class="fa-solid fa-xmark"></i></button>
+                </header>
+                
+                <main class="chat-container" id="chatContainer">
+                    <div class="message bot">
+                        <div class="bubble">Halo! 👋 Saya Cordoba Chat AI, asisten digital dari Universitas Islam Cordoba Banyuwangi.<br><br>Saya siap membantu Anda mendapatkan informasi tentang:<br>• Program studi<br>• Biaya kuliah<br>• Beasiswa<br>• Cara pendaftaran mahasiswa baru<br><br>Silakan tanyakan apa saja seputar kampus atau PMB. Saya dengan senang hati akan membantu 😊</div>
+                    </div>
+                </main>
+
+                <footer class="input-area">
+                    <form id="chatForm">
+                        <input type="text" id="messageInput" placeholder="Ketik pesan Anda..." autocomplete="off" required>
+                        <button type="submit" id="sendBtn">
+                            <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="22" y1="2" x2="11" y2="13"></line>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                            </svg>
+                        </button>
+                    </form>
+                </footer>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
